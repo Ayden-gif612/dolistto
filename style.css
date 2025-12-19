@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+.wrapper{
+    max-width: 800px;
+    box-shadow: 0 0 10px black;
+    margin:  100px auto 20px;
+    border-radius: 10px;
+    padding: 20px;
+}
+.form-wrapper{
+    display: flex;
+    column-gap: 10px;
+}
+.form-wrapper input{
+    width: 90%;
+    padding: 10px;
+    border: 2px solid darkorange;
+    border-radius: 5px;
+}
+
+.form-wrapper #btn_push{
+    padding: 10px;
+    color: darkorange;
+    font-size: 20px;
+    border: 2px solid darkorange;
+    border-radius: 5px;
+}
+
+.form-wrapper #btn_unshift{
+    padding: 10px;
+    color: darkorange;
+    font-size: 20px;
+    border: 2px solid darkorange;
+    border-radius: 5px;
+}
+ul li{
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    color: darkorange;
+    font-size: 18px;
+}
+ul button{
+    padding: 5px;
+    color: darkorange;
+    border: 2px solid darkorange;
+}
+
+.deletebtn{
+    display: flex;
+    column-gap: 10px;
+}
+
+#inputdel{
+    width: 90%;
+    padding: 10px;
+    border: 2px solid darkorange;
+    border-radius: 5px;
+}
+
+#btn_del{
+    padding: 10px;
+    color: darkorange;
+    font-size: 20px;
+    border: 2px solid darkorange;
+    border-radius: 5px;
+}
